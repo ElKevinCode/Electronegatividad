@@ -1,0 +1,239 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: transparent;
+  color: white;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background: #111;
+  padding: 20px;
+  border-bottom: 2px solid #3498db;
+}
+
+h1 {
+  margin: 0;
+  color: #00ffcc;
+}
+
+.tabla-periodica {
+  display: grid;
+  grid-template-columns: repeat(18, 60px);
+  gap: 5px;
+  justify-content: center;
+  margin: 30px auto;
+}
+
+.elemento {
+  background: #3498db;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  box-shadow: 0 0 10px #00ffff;
+  transition: transform 0.3s;
+}
+
+.elemento span {
+  font-size: 0.8em;
+  display: block;
+}
+
+.elemento:hover {
+  transform: scale(1.1);
+  background: #2980b9;
+}
+
+.espacio {
+  background: transparent;
+}
+
+.electronegatividad {
+  margin: 40px auto;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 50%;
+}
+
+th, td {
+  border: 1px solid white;
+  padding: 10px;
+}
+
+th {
+  background: #3498db;
+}
+
+.calculo {
+  margin: 40px;
+}
+
+.Resultados h2 {
+  text-align: center;
+  color: #00ffcc;
+  margin-bottom: 20px;
+}
+
+.grid-tabla {
+  display: grid;
+  grid-template-columns: repeat(18, 1fr);
+  /* 18 columnas */
+  gap: 4px;
+  /* espacio entre elementos */
+  width: 95vw;
+  max-width: 1800px;
+  margin: 20px auto;
+  padding: 10px;
+  border: 2px solid #444;
+  background-color: #111;
+}
+
+/* Espacios para huecos en la tabla */
+.espacio {
+  grid-column: span 1;
+  grid-row: span 1;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Estilo básico para elementos */
+.elemento {
+  border: 1px solid #444;
+  padding: 5px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.elemento:hover {
+  border-color: #00d4ff;
+  transform: scale(1.05);
+}
+
+/* Colores por clasificación */
+.no-metal { background: #66ccff; }
+.metaloide { background: #b4991d; ;}
+.metal-alcalino { background: #3e95fe; }
+.alcalinoterreo { background: #ffb066; }
+.metal-transicion { background: #cc99ff; }
+.metal-postransicional { background: #66ff99; }
+.gas-noble { background: #f04d4d; }
+.propiedad-desconocida { background: #999999; }
+.metal-lantanido { background: #ff99cc; }
+.metal-actinido { background: #ff6699; }
+
+/* Encabezados */
+.grupo {
+  text-align: center;
+  font-weight: bold;
+  color: #00ffcc;
+}
+
+/* Leyenda de colores*/
+.leyenda {
+  margin: 40px auto;
+  text-align: left;
+  width: 60%;
+  color: white;
+}
+
+.leyenda h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00ffcc;
+}
+
+.leyenda-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columnas */
+  grid-template-rows: repeat(3, auto);   /* 3 filas */
+  gap: 15px;
+}
+
+.leyenda-grid div {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: 1em;
+}
+
+.color-box {
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  margin-right: 10px;
+  border-radius: 4px;
+  border: 1px solid #333;
+}
+
+/* Reutiliza tus clases de colores */
+.color-box.no-metal { background: #66ccff; }
+.color-box.metaloide { background: #b4991d; }
+.color-box.metal-alcalino { background: #3e95fe; }
+.color-box.alcalinoterreo { background: #ffb066; }
+.color-box.metal-transicion { background: #cc99ff; }
+.color-box.metal-postransicional { background: #66ff99; }
+.color-box.gas-noble { background: #f04d4d; }
+.color-box.propiedad-desconocida { background: #999999; }
+.color-box.metal-lantanido { background: #ff99cc; }
+.color-box.metal-actinido { background: #ff6699; }
+
+/* Definiciones y Reporte */
+.definiciones, .reporte {
+  margin: 50px auto;
+  width: 80%;
+  text-align: left;
+  color: white;
+}
+
+.definiciones h2, .reporte h2 {
+  text-align: center;
+  color: #00ffcc;
+  margin-bottom: 20px;
+}
+
+/* Animación *
+.animado {
+  opacity: 0;
+  transform: translateY(15px);
+  animation: aparecer 1s ease forwards;
+}
+
+/* Diferentes delays para que aparezcan uno tras otro *
+.animado:nth-child(1) { animation-delay: 0.3s; }
+.animado:nth-child(2) { animation-delay: 0.6s; }
+.animado:nth-child(3) { animation-delay: 0.9s; }
+
+@keyframes aparecer {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}*/
+
+.animado {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.animado.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animado.hidden {
+  opacity: 0;
+  transform: translateY(-40px);
+}
+
+
+

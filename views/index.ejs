@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tabla de Electronegatividad</title>
+  <link rel="stylesheet" href="/styles/style.css">
+</head>
+<body>
+  <!-- SplashCursor Canvas Background -->
+  <canvas id="fluid-canvas" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -1;"></canvas>
+
+  <header>
+    <h1>Tabla Periódica</h1>
+    <p>Explora los posibles enlaces y electronegatividades en los elementos</p>
+  </header>
+
+  <!-- Tabla periódica completa -->
+  <section class="tabla-periodica">
+    <!-- Encabezados de grupos -->
+    <div class="grupo">1</div>
+    <div class="grupo">2</div>
+    <div class="grupo">3</div>
+    <div class="grupo">4</div>
+    <div class="grupo">5</div>
+    <div class="grupo">6</div>
+    <div class="grupo">7</div>
+    <div class="grupo">8</div>
+    <div class="grupo">9</div>
+    <div class="grupo">10</div>
+    <div class="grupo">11</div>
+    <div class="grupo">12</div>
+    <div class="grupo">13</div>
+    <div class="grupo">14</div>
+    <div class="grupo">15</div>
+    <div class="grupo">16</div>
+    <div class="grupo">17</div>
+    <div class="grupo">18</div>
+
+    <!-- Fila 1 -->
+    <div class="elemento no-metal" data-num="1">H<br><span>1</span></div>
+    <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
+    <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
+    <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
+    <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
+    <div class="elemento gas-noble" data-num="2">He<br><span>2</span></div>
+
+    <!-- Fila 2 -->
+    <div class="elemento metal-alcalino" data-num="3">Li<br><span>3</span></div>
+    <div class="elemento alcalinoterreo" data-num="4">Be<br><span>4</span></div>
+    <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
+    <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
+    <div class="espacio"></div><div class="espacio"></div>
+    <div class="elemento metaloide" data-num="5">B<br><span>5</span></div>
+    <div class="elemento no-metal" data-num="6">C<br><span>6</span></div>
+    <div class="elemento no-metal" data-num="7">N<br><span>7</span></div>
+    <div class="elemento no-metal" data-num="8">O<br><span>8</span></div>
+    <div class="elemento no-metal" data-num="9">F<br><span>9</span></div>
+    <div class="elemento gas-noble" data-num="10">Ne<br><span>10</span></div>
+
+    <!-- Fila 3 -->
+    <div class="elemento metal-alcalino" data-num="11">Na<br><span>11</span></div>
+    <div class="elemento alcalinoterreo" data-num="12">Mg<br><span>12</span></div>
+    <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
+    <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
+    <div class="espacio"></div><div class="espacio"></div>
+    <div class="elemento metal-postransicional" data-num="13">Al<br><span>13</span></div>
+    <div class="elemento metaloide" data-num="14">Si<br><span>14</span></div>
+    <div class="elemento no-metal" data-num="15">P<br><span>15</span></div>
+    <div class="elemento no-metal" data-num="16">S<br><span>16</span></div>
+    <div class="elemento no-metal" data-num="17">Cl<br><span>17</span></div>
+    <div class="elemento gas-noble" data-num="18">Ar<br><span>18</span></div>
+
+    <!-- Fila 4 -->
+    <div class="elemento metal-alcalino" data-num="19">K<br><span>19</span></div>
+    <div class="elemento alcalinoterreo" data-num="20">Ca<br><span>20</span></div>
+    <div class="elemento metal-transicion" data-num="21">Sc<br><span>21</span></div>
+    <div class="elemento metal-transicion" data-num="22">Ti<br><span>22</span></div>
+    <div class="elemento metal-transicion" data-num="23">V<br><span>23</span></div>
+    <div class="elemento metal-transicion" data-num="24">Cr<br><span>24</span></div>
+    <div class="elemento metal-transicion" data-num="25">Mn<br><span>25</span></div>
+    <div class="elemento metal-transicion" data-num="26">Fe<br><span>26</span></div>
+    <div class="elemento metal-transicion" data-num="27">Co<br><span>27</span></div>
+    <div class="elemento metal-transicion" data-num="28">Ni<br><span>28</span></div>
+    <div class="elemento metal-transicion" data-num="29">Cu<br><span>29</span></div>
+    <div class="elemento metal-transicion" data-num="30">Zn<br><span>30</span></div>
+    <div class="elemento metal-postransicional" data-num="31">Ga<br><span>31</span></div>
+    <div class="elemento metaloide" data-num="32">Ge<br><span>32</span></div>
+    <div class="elemento metaloide" data-num="33">As<br><span>33</span></div>
+    <div class="elemento no-metal" data-num="34">Se<br><span>34</span></div>
+    <div class="elemento no-metal" data-num="35">Br<br><span>35</span></div>
+    <div class="elemento gas-noble" data-num="36">Kr<br><span>36</span></div>
+
+    <!-- Fila 5 -->
+    <div class="elemento metal-alcalino" data-num="37">Rb<br><span>37</span></div>
+    <div class="elemento alcalinoterreo" data-num="38">Sr<br><span>38</span></div>
+    <div class="elemento metal-transicion" data-num="39">Y<br><span>39</span></div>
+    <div class="elemento metal-transicion" data-num="40">Zr<br><span>40</span></div>
+    <div class="elemento metal-transicion" data-num="41">Nb<br><span>41</span></div>
+    <div class="elemento metal-transicion" data-num="42">Mo<br><span>42</span></div>
+    <div class="elemento metal-transicion" data-num="43">Tc<br><span>43</span></div>
+    <div class="elemento metal-transicion" data-num="44">Ru<br><span>44</span></div>
+    <div class="elemento metal-transicion" data-num="45">Rh<br><span>45</span></div>
+    <div class="elemento metal-transicion" data-num="46">Pd<br><span>46</span></div>
+    <div class="elemento metal-transicion" data-num="47">Ag<br><span>47</span></div>
+    <div class="elemento metal-transicion" data-num="48">Cd<br><span>48</span></div>
+    <div class="elemento metal-postransicional" data-num="49">In<br><span>49</span></div>
+    <div class="elemento metal-postransicional" data-num="50">Sn<br><span>50</span></div>
+    <div class="elemento metaloide" data-num="51">Sb<br><span>51</span></div>
+    <div class="elemento metaloide" data-num="52">Te<br><span>52</span></div>
+    <div class="elemento no-metal" data-num="53">I<br><span>53</span></div>
+    <div class="elemento gas-noble" data-num="54">Xe<br><span>54</span></div>
+
+    <!-- Fila 6 -->
+    <div class="elemento metal-alcalino" data-num="55">Cs<br><span>55</span></div>
+    <div class="elemento alcalinoterreo" data-num="56">Ba<br><span>56</span></div>
+    <div class="elemento metal-lantanido" data-num="57">La<br><span>57</span></div>
+    <div class="elemento metal-transicion" data-num="72">Hf<br><span>72</span></div>
+    <div class="elemento metal-transicion" data-num="73">Ta<br><span>73</span></div>
+    <div class="elemento metal-transicion" data-num="74">W<br><span>74</span></div>
+    <div class="elemento metal-transicion" data-num="75">Re<br><span>75</span></div>
+    <div class="elemento metal-transicion" data-num="76">Os<br><span>76</span></div>
+    <div class="elemento metal-transicion" data-num="77">Ir<br><span>77</span></div>
+    <div class="elemento metal-transicion" data-num="78">Pt<br><span>78</span></div>
+    <div class="elemento metal-transicion" data-num="79">Au<br><span>79</span></div>
+    <div class="elemento metal-transicion" data-num="80">Hg<br><span>80</span></div>
+    <div class="elemento metal-postransicional" data-num="81">Tl<br><span>81</span></div>
+    <div class="elemento metal-postransicional" data-num="82">Pb<br><span>82</span></div>
+    <div class="elemento metal-postransicional" data-num="83">Bi<br><span>83</span></div>
+    <div class="elemento metal-postransicional" data-num="84">Po<br><span>84</span></div>
+    <div class="elemento metal-postransicional" data-num="85">At<br><span>85</span></div>
+    <div class="elemento gas-noble" data-num="86">Rn<br><span>86</span></div>
+
+    <!-- Fila 7 -->
+    <div class="elemento metal-alcalino" data-num="87">Fr<br><span>87</span></div>
+    <div class="elemento alcalinoterreo" data-num="88">Ra<br><span>88</span></div>
+    <div class="elemento metal-actinido" data-num="89">Ac<br><span>89</span></div>
+    <div class="elemento metal-transicion" data-num="104">Rf<br><span>104</span></div>
+    <div class="elemento metal-transicion" data-num="105">Db<br><span>105</span></div>
+    <div class="elemento metal-transicion" data-num="106">Sg<br><span>106</span></div>
+    <div class="elemento metal-transicion" data-num="107">Bh<br><span>107</span></div>
+    <div class="elemento metal-transicion" data-num="108">Hs<br><span>108</span></div>
+    <div class="elemento propiedad-desconocida" data-num="109">Mt<br><span>109</span></div>
+    <div class="elemento propiedad-desconocida" data-num="110">Ds<br><span>110</span></div>
+    <div class="elemento propiedad-desconocida" data-num="111">Rg<br><span>111</span></div>
+    <div class="elemento propiedad-desconocida" data-num="112">Cn<br><span>112</span></div>
+    <div class="elemento propiedad-desconocida" data-num="113">Nh<br><span>113</span></div>
+    <div class="elemento propiedad-desconocida" data-num="114">Fl<br><span>114</span></div>
+    <div class="elemento propiedad-desconocida" data-num="115">Mc<br><span>115</span></div>
+    <div class="elemento propiedad-desconocida" data-num="116">Lv<br><span>116</span></div>
+    <div class="elemento propiedad-desconocida" data-num="117">Ts<br><span>117</span></div>
+    <div class="elemento propiedad-desconocida" data-num="118">Og<br><span>118</span></div>
+
+    <!-- Últimos elementos -->
+    <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
+    <div class="elemento metal-lantanido" data-num="58">Ce<br><span>58</span></div>
+    <div class="elemento metal-lantanido" data-num="59">Pr<br><span>59</span></div>
+    <div class="elemento metal-lantanido" data-num="60">Nd<br><span>60</span></div>
+    <div class="elemento metal-lantanido" data-num="61">Pm<br><span>61</span></div>
+    <div class="elemento metal-lantanido" data-num="62">Sm<br><span>62</span></div>
+    <div class="elemento metal-lantanido" data-num="63">Eu<br><span>63</span></div>
+    <div class="elemento metal-lantanido" data-num="64">Gd<br><span>64</span></div>
+    <div class="elemento metal-lantanido" data-num="65">Tb<br><span>65</span></div>
+    <div class="elemento metal-lantanido" data-num="66">Dy<br><span>66</span></div>
+    <div class="elemento metal-lantanido" data-num="67">Ho<br><span>67</span></div>
+    <div class="elemento metal-lantanido" data-num="68">Er<br><span>68</span></div>
+    <div class="elemento metal-lantanido" data-num="69">Tm<br><span>69</span></div>
+    <div class="elemento metal-lantanido" data-num="70">Yb<br><span>70</span></div>
+    <div class="elemento metal-lantanido" data-num="71">Lu<br><span>71</span></div>
+
+    <!-- Últimos elementos -->
+    <div class="espacio"></div><div class="espacio"></div><div class="espacio"></div><div class="espacio"></div>
+    <div class="elemento metal-actinido" data-num="90">Th<br><span>90</span></div>
+    <div class="elemento metal-actinido" data-num="91">Pa<br><span>91</span></div>
+    <div class="elemento metal-actinido" data-num="92">U<br><span>92</span></div>
+    <div class="elemento metal-actinido" data-num="93">Np<br><span>93</span></div>
+    <div class="elemento metal-actinido" data-num="94">Pu<br><span>94</span></div>
+    <div class="elemento metal-actinido" data-num="95">Am<br><span>95</span></div>
+    <div class="elemento metal-actinido" data-num="96">Cm<br><span>96</span></div>
+    <div class="elemento metal-actinido" data-num="97">Bk<br><span>97</span></div>
+    <div class="elemento metal-actinido" data-num="98">Cf<br><span>98</span></div>
+    <div class="elemento metal-actinido" data-num="99">Es<br><span>99</span></div>
+    <div class="elemento metal-actinido" data-num="100">Fm<br><span>100</span></div>
+    <div class="elemento metal-actinido" data-num="101">Md<br><span>101</span></div>
+    <div class="elemento metal-actinido" data-num="102">No<br><span>102</span></div>
+    <div class="elemento metal-actinido" data-num="103">Lr<br><span>103</span></div>    
+  </section>
+
+  <!--leyenda-->
+  <section class="leyenda">
+  <h2>Simbología de colores</h2>
+  <div class="leyenda-grid">
+    <div><span class="color-box no-metal"></span> No metales</div>
+    <div><span class="color-box metaloide"></span> Metaloides</div>
+    <div><span class="color-box metal-alcalino"></span> Metales alcalinos</div>
+    <div><span class="color-box alcalinoterreo"></span> Metales alcalinotérreos</div>
+    <div><span class="color-box metal-transicion"></span> Metales de transición</div>
+    <div><span class="color-box metal-postransicional"></span> Metales postransicionales</div>
+    <div><span class="color-box gas-noble"></span> Gases nobles</div>
+    <div><span class="color-box propiedad-desconocida"></span> Propiedades desconocidas</div>
+    <div><span class="color-box metal-lantanido"></span> Lantánidos</div>
+    <div><span class="color-box metal-actinido"></span> Actínidos</div>
+  </div>
+</section>
+
+  <!-- Apartado de electronegatividad -->
+  <section class="electronegatividad">
+    <h2>Clasificación de Electronegatividad</h2>
+    <table>
+      <tr><th>ΔEN</th><th>Tipo de enlace</th></tr>
+      <tr><td>&gt; 1.7</td><td>Iónico</td></tr>
+      <tr><td>0.4 - 1.7</td><td>Covalente polar</td></tr>
+      <tr><td>&lt; 0.4</td><td>Covalente no polar</td></tr>
+    </table>
+  </section>
+
+  <!-- Apartado de cálculo -->
+  <section class="calculo">
+    <h2>Calcular posibles enlaces y compuestos</h2>
+    <label>Elemento A: <span id="simboloA" style="font-weight: bold; margin-right: 5px;"></span> (ΔEN: <input id="enA" type="number" step="0.1">)</label>
+    <label>Elemento B: <span id="simboloB" style="font-weight: bold; margin-right: 5px;"></span> (ΔEN: <input id="enB" type="number" step="0.1">)</label>
+    <br><br>
+    <button class="btn" onclick="calcular()">Calcular</button>
+    <!-- Botón para limpiar -->
+    <button class="btn limpiar" onclick="limpiar()">Limpiar</button>
+    <br><br>
+    <h2>Resultados</h2>
+    <div class="resultado" id="resultado"></div>
+  </section>
+
+  <!--Definiciones-->
+  <section class="definiciones">
+  <h2>Definiciones</h2>
+  <p class="animado">
+    <strong>Electronegatividad:</strong> 
+    La electronegatividad es la capacidad de un átomo para atraer electrones hacia sí mismo 
+    cuando forma un enlace químico. En la tabla periódica, esta propiedad aumenta de izquierda 
+    a derecha a lo largo de los periodos y de abajo hacia arriba en los grupos.
+  </p>
+  <p class="animado">
+    <strong>Tipos de enlace:</strong> 
+    Covalente no polar, covalente polar e iónico, según la diferencia de electronegatividad.
+    <br>
+    Puedes predecir el tipo de enlace químico (iónico o covalente) evaluando la diferencia de 
+    electronegatividad entre dos átomos.
+  </p>
+</section>
+
+<section class="reporte">
+  <h2>Reporte</h2>
+  <p class="animado">
+   En esta página se integró la tabla periódica interactiva, diseñada con colores distintivos 
+   para cada grupo y clasificación de elementos. Además, se añadió una calculadora de enlaces 
+   y compuestos que permite seleccionar dos elementos y obtener información sobre el tipo de 
+   enlace y la posible fórmula química resultante.
+   <br>
+   <br>
+   🔬 Proceso de cálculo
+   <br>
+   1. Selección de elementos
+   <br>
+   Cada elemento de la tabla tiene atributos (data-num) que permiten identificarlo.
+   <br>
+   Al hacer clic, se autocompleta la electronegatividad en los campos de cálculo y se guarda 
+   el símbolo del elemento.
+   <br>
+   <br>
+   2. Diferencia de electronegatividad (ΔEN)
+    <br>
+    Se calcula con la fórmula:
+    <br>
+    <br>
+    --- Δ𝐸𝑁=∣𝐸𝑁𝐴−𝐸𝑁𝐵∣ ---
+    <br>
+    <br>
+    Según el valor de ΔEN se clasifica el enlace:
+    <br>
+    <br>
+    ΔEN > 1.7 → Enlace iónico
+    <br>
+    0.4 ≤ ΔEN ≤ 1.7 → Enlace covalente polar
+    <br>
+    ΔEN < 0.4 → Enlace covalente no polar
+    <br>
+    <br>
+    3. Valencias y balanceo de fórmulas
+    <br>
+    Cada elemento tiene asociada una valencia común (ejemplo: H = 1, O = 2, Al = 3).
+    <br>
+    Se calcula el mínimo común múltiplo (MCM) de las valencias para balancear la fórmula.
+    <br>
+    <br>
+    Ejemplo:
+    <br>
+    - H (1) y O (2) → MCM = 2 → H₂O
+    <br>
+    - Na (1) y Cl (1) → MCM = 1 → NaCl
+    <br>
+    - Al (3) y O (2) → MCM = 6 → Al₂O₃
+    <br>
+    <br>
+    4. Generación de la fórmula química
+    <br>
+    Se concatenan los símbolos con subíndices según la proporción obtenida.
+    <br>
+    El resultado se muestra junto al tipo de enlace.
+    <br>
+    <br>
+    📊 Resultados obtenidos
+    <br>
+    El sistema no solo indica el tipo de enlace, sino que también genera la fórmula balanceada del compuesto.
+    <br>
+    Ejemplos prácticos:
+    <br>
+    -   H + O → H₂O (agua)
+    <br>
+    -   Na + Cl → NaCl (sal común)
+    <br>
+    -   Al + O → Al₂O₃ (óxido de aluminio)
+    
+  </p>
+</section>
+
+  <!-- Lógica de cálculo -->
+  <script src="/js/calculo.js"></script>
+
+  <!-- Implementación de SplashCursor (WebGL Fluid) adaptado para EJS/VanillaJS -->
+  <script src="https://cdn.jsdelivr.net/npm/webgl-fluid"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const canvas = document.getElementById('fluid-canvas');
+      
+      // Inicializar la simulación de fluido
+      WebGLFluid(canvas, {
+        IMMEDIATE: true,
+        TRIGGER: 'hover',
+        SIM_RESOLUTION: 128,
+        DYE_RESOLUTION: 1024,
+        CAPTURE_RESOLUTION: 512,
+        DENSITY_DISSIPATION: 2.5,
+        VELOCITY_DISSIPATION: 0.6,
+        PRESSURE: 0.8,
+        PRESSURE_ITERATIONS: 20,
+        CURL: 15,
+        SPLAT_RADIUS: 0.15,
+        SPLAT_FORCE: 3000,
+        SHADING: true,
+        COLORFUL: true,
+        COLOR_UPDATE_SPEED: 10,
+        PAUSED: false,
+        BACK_COLOR: { r: 17, g: 17, b: 17 }, // Coincide con #111
+        TRANSPARENT: false,
+        BLOOM: false, // Apagado para reducir el brillo neón
+        BLOOM_ITERATIONS: 8,
+        BLOOM_RESOLUTION: 256,
+        BLOOM_INTENSITY: 0.4,
+        BLOOM_THRESHOLD: 0.6,
+        BLOOM_SOFT_KNEE: 0.7,
+        SUNRAYS: false, // Apagado para evitar rayos de luz que distraen
+        SUNRAYS_RESOLUTION: 196,
+        SUNRAYS_WEIGHT: 1.0,
+      });
+
+      // Reenviar eventos de ratón/toque al canvas para que el fluido reaccione en toda la página
+      const forwardEvent = (e) => {
+        const rect = canvas.getBoundingClientRect();
+        // WebGLFluid escucha eventos directamente en el canvas, por lo que creamos clones
+        const clonedEvent = new MouseEvent(e.type, {
+          clientX: e.clientX,
+          clientY: e.clientY,
+          bubbles: false,
+          cancelable: false
+        });
+        canvas.dispatchEvent(clonedEvent);
+      };
+
+      window.addEventListener('mousemove', forwardEvent, { passive: true });
+      window.addEventListener('mousedown', forwardEvent, { passive: true });
+      window.addEventListener('mouseup', forwardEvent, { passive: true });
+    });
+  </script>
+</body>
+</html>
